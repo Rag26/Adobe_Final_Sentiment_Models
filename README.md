@@ -15,7 +15,7 @@ This project aims to develop a sentiment analysis model to help Adobe’s Creati
 You don’t need to install anything or clone the repository locally. Just follow these steps:
 
 ### Links to both Google Colabs
-Sentiment Classifier: 
+Sentiment Classifier: https://colab.research.google.com/drive/1bx40OKJkb11XVHZFqv7TyZSWRvoMoivM?usp=sharing
 
 Product  Related Classifier: 
 
