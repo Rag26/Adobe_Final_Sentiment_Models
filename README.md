@@ -17,7 +17,7 @@ You don’t need to install anything or clone the repository locally. Just follo
 ### Links to both Google Colabs
 Sentiment Classifier: https://colab.research.google.com/drive/1bx40OKJkb11XVHZFqv7TyZSWRvoMoivM?usp=sharing
 
-Product  Related Classifier: 
+Product  Related Classifier: https://colab.research.google.com/drive/1qppfPIwc0WBl1O2coeND2w-0fZtYHGz2?authuser=1#scrollTo=IjyolOn0kU6k
 
  ### Prerequisites
   - A Google account
